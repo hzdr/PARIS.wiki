@@ -1,0 +1,19 @@
+Welcome to the ddafa wiki!
+
+# Building and usage
+
+[Build instructions]()
+
+[Usage]()
+
+[Geometry file format]()
+
+# Documentation
+
+[Data processing]()
+
+[Interpolation method]()
+
+[Memory management]()
+
+[Output data format]()
