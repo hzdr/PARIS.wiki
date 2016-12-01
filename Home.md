@@ -6,7 +6,7 @@ Welcome to the ddafa wiki!
 
 [Usage](https://github.com/HZDR-FWDF/ddafa/wiki/Usage)
 
-[Geometry file format]()
+[Geometry file format](https://github.com/HZDR-FWDF/ddafa/wiki/Geometry-file-format)
 
 [Region of Interest]()
 
