@@ -18,4 +18,8 @@ Welcome to the ddafa wiki!
 
 [Memory management]()
 
-[Output data format]()
+[Output data format](https://github.com/HZDR-FWDF/ddafa/wiki/Output-data-format)
+
+# Development
+
+[Adding new stages]()
