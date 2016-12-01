@@ -4,7 +4,7 @@ Welcome to the ddafa wiki!
 
 [Build instructions](https://github.com/HZDR-FWDF/ddafa/wiki/Build-instructions)
 
-[Usage]()
+[Usage](https://github.com/HZDR-FWDF/ddafa/wiki/Usage)
 
 [Geometry file format]()
 
