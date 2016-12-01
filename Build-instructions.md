@@ -10,7 +10,7 @@ git clone https://github.com/HZDR-FWDF/ddafa.git
 
 # Branch selection
 
-We strongly recommend the usage of the latest stable branch (currently 0.2). Issue the following commands from the top-level directory (i.e. the directory in which the "ddrf" and "ddafa" folders reside):
+We strongly recommend the usage of the latest stable branch (currently 0.2). Issue the following commands from the top-level directory (i.e. the directory in which the ``ddrf`` and ``ddafa`` directories reside):
 
 ```
 cd ddrf
@@ -48,7 +48,7 @@ Most users can delete the second line as they typically won't utilize two differ
 
 # Building
 
-Issue the following commands in the "ddafa" directory:
+Issue the following commands in the ``ddafa`` directory:
 
 ```
 mkdir build
@@ -57,4 +57,4 @@ cmake -DDDRF_INCLUDE_PATH=/absolute/path/to/ddrf/include -DCMAKE_BUILD_TYPE=Rele
 make
 ```
 
-Note that DDRF_INCLUDE_PATH needs to point to the include directory in the "ddrf" directory! If everything went well, the executable will be in ``ddafa/build/Release``.
+Note that ``DDRF_INCLUDE_PATH`` needs to point to the ``include`` directory in the ``ddrf`` directory! If everything went well, the executable will be in ``ddafa/build/Release``.
