@@ -2,9 +2,9 @@
 
 Clone the necessary repositories:
 
-```git clone https://github.com/HZDR-FWDF/ddrf.git
+``git clone https://github.com/HZDR-FWDF/ddrf.git
+git clone https://github.com/HZDR-FWDF/ddafa.git``
 
-git clone https://github.com/HZDR-FWDF/ddafa.git```
 
 # Branch selection
 
