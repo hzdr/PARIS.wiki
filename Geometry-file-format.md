@@ -5,7 +5,7 @@ The file has the following basic layout:
 ```
 var1=value1
 var2=value2
-etc.
+[etc.]
 ```
 
 It needs to contain all of the following variables:
