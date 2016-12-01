@@ -1,4 +1,4 @@
-### Cloning
+## Cloning
 
 Clone the necessary repositories:
 
@@ -8,7 +8,7 @@ git clone https://github.com/HZDR-FWDF/ddafa.git
 ```
 
 
-# Branch selection
+## Branch selection
 
 We strongly recommend the usage of the latest stable branch (currently 0.2). Issue the following commands from the top-level directory (i.e. the directory in which the ``ddrf`` and ``ddafa`` directories reside):
 
@@ -19,7 +19,7 @@ cd ../ddafa
 git checkout 0.2
 ```
 
-# Dependencies
+## Dependencies
 
 In order to build ddafa you need to satisfy the following package dependencies:
 
@@ -31,7 +31,7 @@ In order to build ddafa you need to satisfy the following package dependencies:
 * Boost.Log
 * Boost.Program_options
 
-# Build preparations
+## Build preparations
 
 Before building you need to ensure that the generated GPU code matches your target architecture. Edit the top-level CMakeLists.txt and look for the following lines:
 
@@ -46,7 +46,7 @@ Most users can delete the second line as they typically won't utilize two differ
 -gencode arch=compute_50,code=sm_50;
 ```
 
-# Building
+## Building
 
 Issue the following commands in the ``ddafa`` directory:
 
