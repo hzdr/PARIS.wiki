@@ -2,7 +2,7 @@ Welcome to the ddafa wiki!
 
 # Building and usage
 
-[Build instructions]()
+[Build instructions](https://github.com/HZDR-FWDF/ddafa/wiki/Build-instructions)
 
 [Usage]()
 
