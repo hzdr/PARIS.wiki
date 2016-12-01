@@ -15,9 +15,9 @@ The geometry mode is invoked by passing only the geometry file:
 
 ## Reconstruction mode
 
-The reconstruction mode needs at least a geometry file, a readable directory containing the projections and a writeable output path:
-
 ### Basic usage
+
+The reconstruction mode needs at least a geometry file, a readable directory containing the projections and a writeable output path:
 
 ```
 # writes volume to /output/path/vol.ddbvf
