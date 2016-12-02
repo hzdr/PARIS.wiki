@@ -14,7 +14,7 @@ Welcome to the ddafa wiki!
 
 [Data processing]()
 
-[Interpolation method]()
+[Interpolation method](https://github.com/HZDR-FWDF/ddafa/wiki/Interpolation-method)
 
 [Memory management]()
 
