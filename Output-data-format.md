@@ -9,3 +9,7 @@
 * Bytes 14 - 17: data dimension (z)
 * Bytes 18 - 21: offset to the first image (relative to the end of the offset information, i.e. Byte 22)
 * Bytes 22 - 31: reserved for future use
+
+## Data
+
+Data is layed out in a straightforward way, there are no offsets between rows or individual slices. The data format is the machine's native ``float`` format.
