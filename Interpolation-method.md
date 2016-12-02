@@ -1,0 +1,1 @@
+Backprojection of individual voxels relies on interpolation of the corresponding projection pixels. In ddafa 0.2 CUDA's builtin bilinear interpolation is used as described [here](http://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#linear-filtering).
