@@ -12,4 +12,4 @@
 
 ## Data
 
-Data is layed out in a straightforward way, there are no offsets between rows or individual slices. The data format is the machine's native ``float`` format.
+Data is layed out in a straightforward way, there are no offsets between rows or individual slices. The data format is the machine's native ``float`` format (usually 32-bit) where '0' means black and '1' means white.
