@@ -47,10 +47,10 @@ Following the ``--roi`` switch the user needs to specify the coordinates of the 
 In order to save time during reconstructions the user can optionally choose to backproject only every ``n``th projection using the ``--quality`` parameter:
 
 ```
-./ddafa [geometry,input,output] --quality 2
+./ddafa [geometry,input,output] --quality n
 ```
 
-In the above case, every second projection will be backprojected; higher values will further reduce the output volume's quality.
+Example: For ``n = 2``, every second projection will be backprojected; higher values will further reduce the output volume's quality.
 
 ### Custom projection angles
 
