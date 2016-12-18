@@ -8,18 +8,20 @@ Welcome to the ddafa wiki!
 
 [Geometry file format](https://github.com/HZDR-FWDF/ddafa/wiki/Geometry-file-format)
 
-[Region of Interest]()
+[Region of Interest]() -- TODO
 
 # Documentation
 
-[Data processing]()
+[Data processing]() -- TODO
 
 [Interpolation method](https://github.com/HZDR-FWDF/ddafa/wiki/Interpolation-method)
 
-[Memory management]()
+[Memory management]() -- TODO
 
 [Output data format](https://github.com/HZDR-FWDF/ddafa/wiki/Output-data-format)
 
 # Development
 
-[Adding new stages]()
+[Adding new stages]() -- TODO
+
+[Program porting]() -- TODO
