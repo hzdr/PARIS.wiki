@@ -1,12 +1,12 @@
-Welcome to the ddafa wiki!
+Welcome to the PARIS wiki!
 
 # Building and usage
 
-[Build instructions](https://github.com/HZDR-FWDF/ddafa/wiki/Build-instructions)
+[Build instructions](https://github.com/HZDR-FWDF/PARIS/wiki/Build-instructions)
 
-[Usage](https://github.com/HZDR-FWDF/ddafa/wiki/Usage)
+[Usage](https://github.com/HZDR-FWDF/PARIS/wiki/Usage)
 
-[Geometry file format](https://github.com/HZDR-FWDF/ddafa/wiki/Geometry-file-format)
+[Geometry file format](https://github.com/HZDR-FWDF/PARIS/wiki/Geometry-file-format)
 
 [Region of Interest](https://github.com/HZDR-FWDF/PARIS/wiki/Region-of-interest)
 
@@ -14,11 +14,11 @@ Welcome to the ddafa wiki!
 
 [Data processing]() -- TODO
 
-[Interpolation method](https://github.com/HZDR-FWDF/ddafa/wiki/Interpolation-method)
+[Interpolation method](https://github.com/HZDR-FWDF/PARIS/wiki/Interpolation-method)
 
 [Memory management]() -- TODO
 
-[Output data format](https://github.com/HZDR-FWDF/ddafa/wiki/Output-data-format)
+[Output data format](https://github.com/HZDR-FWDF/PARIS/wiki/Output-data-format)
 
 # Development
 
