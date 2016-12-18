@@ -3,25 +3,25 @@
 Clone the necessary repositories:
 
 ```
-git clone https://github.com/HZDR-FWDF/ddrf.git
-git clone https://github.com/HZDR-FWDF/ddafa.git
+git clone https://github.com/HZDR-FWDF/GLADOS.git
+git clone https://github.com/HZDR-FWDF/PARIS.git
 ```
 
 
 ## Branch selection
 
-We strongly recommend the usage of the latest stable branch (currently 0.2). Issue the following commands from the top-level directory (i.e. the directory in which the ``ddrf`` and ``ddafa`` directories reside):
+We strongly recommend the usage of the latest stable branch (currently 0.2). Issue the following commands from the top-level directory (i.e. the directory in which the ``GLADOS`` and ``PARIS`` directories reside):
 
 ```
-cd ddrf
+cd GLADOS
 git checkout 0.2
-cd ../ddafa
+cd ../PARIS
 git checkout 0.2
 ```
 
 ## Dependencies
 
-In order to build ddafa you need to satisfy the following package dependencies:
+In order to build PARIS you need to satisfy the following package dependencies:
 
 * CMake >= 3.5
 * CUDA 8.0
@@ -48,13 +48,13 @@ Most users can delete the second line as they typically won't utilize two differ
 
 ## Building
 
-Issue the following commands in the ``ddafa`` directory:
+Issue the following commands in the ``PARIS`` directory:
 
 ```
 mkdir build
 cd build
-cmake -DDDRF_INCLUDE_PATH=/absolute/path/to/ddrf/include -DCMAKE_BUILD_TYPE=Release ..
+cmake -DGLADOS_INCLUDE_PATH=/absolute/path/to/glados/include -DCMAKE_BUILD_TYPE=Release ..
 make
 ```
 
-Note that ``DDRF_INCLUDE_PATH`` needs to point to the ``include`` directory in the ``ddrf`` directory! If everything went well, the executable will be in ``ddafa/build/Release``.
+Note that ``GLADOS_INCLUDE_PATH`` needs to point to the ``include`` directory in the ``GLADOS`` directory! If everything went well, the executable will be in ``PARIS/build/Release``.
