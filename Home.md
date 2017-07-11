@@ -6,6 +6,8 @@ Welcome to the PARIS wiki!
 
 [Usage](https://github.com/HZDR-FWDF/PARIS/wiki/Usage)
 
+[Run on HZDR cluster](https://github.com/HZDR-FWDF/PARIS/wiki/Apply-on-HZDR-Cluster)
+
 [Geometry file format](https://github.com/HZDR-FWDF/PARIS/wiki/Geometry-file-format)
 
 [Region of Interest](https://github.com/HZDR-FWDF/PARIS/wiki/Region-of-interest)
