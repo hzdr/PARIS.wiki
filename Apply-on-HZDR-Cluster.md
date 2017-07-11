@@ -4,4 +4,11 @@
 
 ### Details
 First of all you have to connect to the HZDR cluster
-' ssh hypnos '
+
+```ssh hypnos```
+
+Afterwards load required moduls
+- cuda\8.061
+- cmake\xxx
+- 
+Afterwards allocate required 
