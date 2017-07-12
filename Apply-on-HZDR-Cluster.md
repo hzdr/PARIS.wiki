@@ -1,6 +1,6 @@
 # Using PARIS on HZDR Cluster
 
-This short tutorial is intended to enable the user to run the PARIS program on GPU hardware installed at the GPU hotel of the HZDR HPC cluster. Before starting the user is required familiarize himself with general cluster usage:
+This short tutorial is intended to enable the user to run the PARIS program on GPU hardware installed at the GPU hotel of the HZDR HPC cluster. Before starting the user is required to familiarize himself with general cluster usage:
 
 [HPC Cluster Usage Tutorial](https://www.hzdr.de/db/Cms?pOid=47864&pNid=3529&pLang=en)
 
