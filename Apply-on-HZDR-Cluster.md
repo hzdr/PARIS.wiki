@@ -21,7 +21,7 @@ Load the required software packages to compile and run the PARIS program using
     module load cmake/3.7.2
 
 
-The user might load these software packages automatically during cluster log on by modifying the respective lines in the `own.modules` file which is located in the users home directory.
+The user might load these software packages automatically during cluster log on by modifying the respective lines in the `own.modules` file which is located in the user's home directory.
 
 To monitor the status of jobs and nodes use the two GUI programs `xpbs` and `xpbsmon` as instructed in the HPC Cluster Usage Tutorial. The GPU hotel node is named `gpu006`.
 
