@@ -63,7 +63,7 @@ to retrieve the PCI-bus-ID of the respective GPU hardware.
 As per tactic consent, the user should only use his own GPU hardware provided to gpu-hotel. A quick and easy solution is to use the environment variable `CUDA_VISIBLE_DEVICES` to restrict the devices that the PARIS program sees. Since by default the CUDA-API enumerates and sorts devices by their compute capabilities and, however, `nvidia-smi` only provides PCI-bus-ID enumeration, the environment variable `CUDA_DEVICE_ORDER` has to be used to change the CUDA-API enumeration behavior:
 
     user@gpu006>export CUDA_DEVICE_ORDER=PCI_BUS_ID
-    user@gpu006>export CUDA_VISIBLE_DEVICE=X
+    user@gpu006>export CUDA_VISIBLE_DEVICES=X
 
 thereby X has to be replaced by the GPU PCI bus ID.
 
