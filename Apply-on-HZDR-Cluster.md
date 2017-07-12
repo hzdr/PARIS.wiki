@@ -71,7 +71,7 @@ Then the PARIS program can be run from the command line
 
     user@gpu006>./paris [...]
 
-using the appropriate command line parameters ([Usage]https://github.com/HZDR-FWDF/PARIS/wiki/Usage).
+using the appropriate command line parameters ([Usage](https://github.com/HZDR-FWDF/PARIS/wiki/Usage)).
 
 Access to the HPC data storage is available through the paths `/net/cns`, `/data` and `/bigdata`.
 
